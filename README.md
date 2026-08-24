@@ -1,7 +1,7 @@
 #  ERVA ŞENGÜL 
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=E91E63&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student+%F0%9F%92%BB" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=E91E63&center=true&vCenter=true&width=600&lines=Computer+Engineer+%F0%9F%92%BB" alt="Typing SVG" />
 </div>
 <div align="center">
   <a href="https://www.ervasengul.com" target="_blank">
